@@ -752,7 +752,7 @@ const LOGO_O = [0.709, -0.745, 0.653, -0.786, 0.646, -0.788, 0.639, -0.795, 0.63
 function logo(c, x, y, s, hole) {
   const path = (pts, k) => { c.moveTo(x + pts[0] * k, y + pts[1] * k); for (let i = 2; i < pts.length; i += 2) c.lineTo(x + pts[i] * k, y + pts[i + 1] * k); c.closePath(); };
   c.save(); c.lineJoin = 'round';
-  c.fillStyle = GL; c.beginPath(); path(LOGO_O, s); c.fill();
+  c.fillStyle = '#0887A0'; c.beginPath(); path(LOGO_O, s); c.fill();
   c.globalCompositeOperation = hole ? 'source-over' : 'destination-out';
   c.fillStyle = hole || '#000'; c.beginPath(); path(LOGO_H, s); c.fill();
   c.restore();
